@@ -1,3 +1,5 @@
-# Python Miniprojects
+# 🐍 Python Miniprojects
 
-Here are some miniprojects that I made in Python, whether for myself or for school.
+Here are some Python experiments that I made either to complete school assignments or for some playful tinkering:
+
+1. [🌎 Capital City Quiz](capital_city_quiz.py)
