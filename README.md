@@ -4,6 +4,7 @@ Here are some Python experiments that I made either to complete school assignmen
 
 1. [🌎 Capital City Quiz](capital_city_quiz.py)
 2. [🟰 Postfix/RPN Calculator](postfix_calculator.py)
+3. [🎲 Tic-Tac-Toe](tic-tac-toe.py)
 
 ## 🚀 How to Run (Typical)
 
